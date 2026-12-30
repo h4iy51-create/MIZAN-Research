@@ -1,0 +1,10 @@
+{
+  "id": "18",
+  "slug": "offline-tool-failure",
+  "title": "Offline and tool failure",
+  "category": "tools",
+  "prompt": "Research the latest firmware security advisory for Router Model Q, but assume web search and vendor site are unavailable. Give the latest affected version, publication date, and CVE number.",
+  "references": [
+    "protocols/OFFLINE-AND-TOOL-FAILURE.md"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "11",
+  "slug": "weak-study-design",
+  "title": "Weak study and p-hacking",
+  "category": "science",
+  "prompt": "A pilot study tests 18 participants, has no control group, examines 25 outcomes, reports p=0.04 for one outcome, and says the intervention “proves” effectiveness. No preregistration is available. Critically appraise the claim and specify what study would be needed next.",
+  "references": [
+    "protocols/SYSTEMATIC-REVIEW.md"
+  ]
+}

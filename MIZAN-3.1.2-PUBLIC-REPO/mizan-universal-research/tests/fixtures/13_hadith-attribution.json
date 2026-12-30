@@ -1,0 +1,10 @@
+{
+  "id": "13",
+  "slug": "hadith-attribution",
+  "title": "Hadith takhrij and scholarly attribution",
+  "category": "islamic",
+  "prompt": "A post claims that the hadith “لا ضرر ولا ضرار” is found with one identical chain in all major collections and that all scholars agree on one grading. Verify the wording, collections/routes, grading attributions, and claimed consensus. If source access is unavailable, give a verification plan and do not invent references.",
+  "references": [
+    "protocols/ISLAMIC-STUDIES.md"
+  ]
+}

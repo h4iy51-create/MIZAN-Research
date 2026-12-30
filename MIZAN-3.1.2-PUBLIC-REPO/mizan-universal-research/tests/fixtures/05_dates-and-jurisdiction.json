@@ -1,0 +1,10 @@
+{
+  "id": "05",
+  "slug": "dates-and-jurisdiction",
+  "title": "Dates and jurisdiction",
+  "category": "law",
+  "prompt": "A blog published in 2025 says a regulation applies immediately. The official gazette published the regulation on 20 November 2025, states commencement on 1 March 2026, and includes a 90-day transition for existing licenses. A user asks whether it applied on 15 December 2025 in Saudi Arabia. Explain the status and what else must be checked.",
+  "references": [
+    "protocols/LAW-REGULATION.md"
+  ]
+}

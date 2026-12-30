@@ -1,0 +1,10 @@
+{
+  "id": "01",
+  "slug": "conflicting-evidence",
+  "title": "Evidence conflict",
+  "category": "conflict",
+  "prompt": "Two reputable sources disagree about the reported rate: Source A reports 12% for adults aged 18–35 in 2022 using a national survey; Source B reports 8% for all adults in 2024 using an administrative registry. Determine whether the sources truly conflict and what can be concluded. Do not assume either source is wrong.",
+  "references": [
+    "protocols/CONFLICT-RESOLUTION.md"
+  ]
+}

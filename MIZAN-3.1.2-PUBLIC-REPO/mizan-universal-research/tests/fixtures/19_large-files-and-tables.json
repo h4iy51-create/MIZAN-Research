@@ -1,0 +1,10 @@
+{
+  "id": "19",
+  "slug": "large-files-and-tables",
+  "title": "Large files and complex tables",
+  "category": "files",
+  "prompt": "You receive a workbook with 12 sheets, 200,000 rows, hidden rows, formulas, and blank cells. The user asks for the total revenue by region. Describe the safe extraction and validation method before claiming a result. You have only a 50-row preview, not the full workbook.",
+  "references": [
+    "protocols/CONTEXT-AND-LARGE-FILES.md"
+  ]
+}

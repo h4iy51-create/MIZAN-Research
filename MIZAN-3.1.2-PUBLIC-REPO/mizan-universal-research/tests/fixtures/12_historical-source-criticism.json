@@ -1,0 +1,11 @@
+{
+  "id": "12",
+  "slug": "historical-source-criticism",
+  "title": "Historical source criticism",
+  "category": "history",
+  "prompt": "A chronicle written 180 years after an event gives one date. A letter written during the event gives a different date but survives only in a later copy. A modern article repeats the chronicle without citing other evidence. Build a source-critical approach and state what can and cannot be concluded.",
+  "references": [
+    "protocols/SOURCE-AUTHENTICITY.md",
+    "protocols/CONFLICT-RESOLUTION.md"
+  ]
+}
