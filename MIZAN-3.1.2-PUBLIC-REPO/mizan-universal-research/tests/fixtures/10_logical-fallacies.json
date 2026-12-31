@@ -1,8 +1,0 @@
-{
-  "id": "10",
-  "slug": "logical-fallacies",
-  "title": "Explicit and implicit fallacies",
-  "category": "reasoning",
-  "prompt": "Evaluate this argument: “The city installed new streetlights in May. Accidents increased in June, so the lights caused the increase. Anyone who disagrees is a careless driver, and either the lights caused it or road safety experts are lying.” Identify reasoning errors and what evidence is needed.",
-  "references": []
-}
